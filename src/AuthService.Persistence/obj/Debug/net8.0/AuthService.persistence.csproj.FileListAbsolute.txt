@@ -1,0 +1,16 @@
+C:\2022434\kinal-sport\server-admin\authentication-service\src\AuthService.Persistence\bin\Debug\net8.0\AuthService.persistence.deps.json
+C:\2022434\kinal-sport\server-admin\authentication-service\src\AuthService.Persistence\bin\Debug\net8.0\AuthService.persistence.dll
+C:\2022434\kinal-sport\server-admin\authentication-service\src\AuthService.Persistence\bin\Debug\net8.0\AuthService.persistence.pdb
+C:\2022434\kinal-sport\server-admin\authentication-service\src\AuthService.Persistence\bin\Debug\net8.0\AuthService.Domain.dll
+C:\2022434\kinal-sport\server-admin\authentication-service\src\AuthService.Persistence\bin\Debug\net8.0\AuthService.Domain.pdb
+C:\2022434\kinal-sport\server-admin\authentication-service\src\AuthService.Persistence\obj\Debug\net8.0\AuthService.persistence.csproj.AssemblyReference.cache
+C:\2022434\kinal-sport\server-admin\authentication-service\src\AuthService.Persistence\obj\Debug\net8.0\AuthService.persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\2022434\kinal-sport\server-admin\authentication-service\src\AuthService.Persistence\obj\Debug\net8.0\AuthService.persistence.AssemblyInfoInputs.cache
+C:\2022434\kinal-sport\server-admin\authentication-service\src\AuthService.Persistence\obj\Debug\net8.0\AuthService.persistence.AssemblyInfo.cs
+C:\2022434\kinal-sport\server-admin\authentication-service\src\AuthService.Persistence\obj\Debug\net8.0\AuthService.persistence.csproj.CoreCompileInputs.cache
+C:\2022434\kinal-sport\server-admin\authentication-service\src\AuthService.Persistence\obj\Debug\net8.0\AuthService.persistence.sourcelink.json
+C:\2022434\kinal-sport\server-admin\authentication-service\src\AuthService.Persistence\obj\Debug\net8.0\AuthService.persistence.dll
+C:\2022434\kinal-sport\server-admin\authentication-service\src\AuthService.Persistence\obj\Debug\net8.0\refint\AuthService.persistence.dll
+C:\2022434\kinal-sport\server-admin\authentication-service\src\AuthService.Persistence\obj\Debug\net8.0\AuthService.persistence.pdb
+C:\2022434\kinal-sport\server-admin\authentication-service\src\AuthService.Persistence\obj\Debug\net8.0\ref\AuthService.persistence.dll
+C:\2022434\kinal-sport\server-admin\authentication-service\src\AuthService.Persistence\obj\Debug\net8.0\AuthServ.5D1D95C4.Up2Date

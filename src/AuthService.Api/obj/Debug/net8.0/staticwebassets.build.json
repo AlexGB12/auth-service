@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "204qH/YcGJVCym1LyDgxoA0O9b0xwwEynobWypys6Yo=",
+  "Source": "AuthService.api",
+  "BasePath": "_content/AuthService.api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
